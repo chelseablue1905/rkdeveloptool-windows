@@ -1,0 +1,16 @@
+*.o
+*.exe
+*~
+.deps
+Makefile
+Makefile.in
+aclocal.m4
+autom4te.cache
+config.log
+config.status
+configure
+rkdeveloptool
+rkdeveloptool*bz2
+cfg/config.h
+cfg/stamp-h1
+log/
